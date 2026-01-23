@@ -53,10 +53,17 @@ const Header = () => {
     >
       <nav className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
-          {/* Logo */}
-          <div className="text-2xl font-bold text-gradient">
-            Rishitha P.
-          </div>
+         <div
+  className={`text-3xl tracking-wide transition-all duration-300 font-serif ${
+    isScrolled
+      ? 'font-semibold text-gradient'
+      : 'font-semibold text-white'
+  }`}
+>
+  Rishitha <span className="font-light">Pemmireddy</span>
+</div>
+
+
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center space-x-8">

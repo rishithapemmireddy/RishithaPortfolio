@@ -34,6 +34,32 @@ const Experience = () => {
         "Worked under Prof. Ramesh Loganathan with focus on teamwork and collaboration"
       ],
       type: "Internship"
+    },
+    {
+      company: "K-HUB (College Club)",
+      position: "Senior Developer",
+      duration: "Mar 2025 – Present",
+      location: "KIET, India",
+      description: [
+        "Leading development initiatives and mentoring junior developers",
+        "Building innovative college-level projects with real-world applications",
+        "Enhancing technical workshops and guiding peers in modern technologies",
+        "Collaborating with club members on AI, ML, and full-stack development projects"
+      ],
+      type: "Leadership Role"
+    },
+    {
+      company: "Parardhi Technologies",
+      position: "AI/ML Intern",
+      duration: "Sep 2025 – Present",
+      location: "Remote",
+      description: [
+        "Working on Artificial Intelligence and Machine Learning model development",
+        "Implementing NLP and Computer Vision solutions for real-world problems",
+        "Collaborating with senior developers on production-ready ML pipelines",
+        "Contributing to research and deployment of AI-powered applications"
+      ],
+      type: "Internship"
     }
   ];
 

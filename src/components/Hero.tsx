@@ -1,6 +1,7 @@
 import { Button } from '@/components/ui/button';
 import { Github, Linkedin, Mail, Phone, ChevronDown } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { Avatar, AvatarImage, AvatarFallback } from '@/components/ui/avatar';
 
 const Hero = () => {
   const socialLinks = [
@@ -36,27 +37,38 @@ const Hero = () => {
   return (
     <section className="min-h-screen flex items-center justify-center gradient-hero relative overflow-hidden">
       {/* Background Pattern */}
-      <div className="absolute inset-0 opacity-10">
+      {/* <div className="absolute inset-0 opacity-10">
         <div className="absolute top-10 left-10 w-20 h-20 border border-white rounded-full animate-float"></div>
         <div className="absolute top-1/3 right-20 w-16 h-16 border border-white rounded-full animate-float" style={{ animationDelay: '1s' }}></div>
         <div className="absolute bottom-20 left-1/4 w-12 h-12 border border-white rounded-full animate-float" style={{ animationDelay: '2s' }}></div>
-      </div>
+      </div> */}
 
       <div className="container mx-auto px-4 text-center relative z-10">
+        
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           className="max-w-4xl mx-auto"
         >
-          {/* Name */}
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2, duration: 0.8 }}
-            className="text-5xl md:text-7xl font-bold text-white mb-6"
+            className="text-5xl md:text-7xl font-bold text-white mb-6 flex items-center justify-center gap-6"
           >
             Rishitha Pemmireddy
+
+            {/* Big Circle Avatar */}
+            <motion.div 
+              layoutId="profileAvatar"
+              transition={{ duration: 0.7, ease: "easeInOut" }}
+              className="w-40 h-40"  // big
+            >
+              <Avatar className="w-full h-full border-4 border-white">
+                <AvatarImage src="/pics/rishipivc.jpg" />
+              </Avatar>
+            </motion.div>
           </motion.h1>
 
           {/* Tagline */}
@@ -68,6 +80,7 @@ const Hero = () => {
           >
             AI & Data Science Enthusiast | Full-Stack Developer | Machine Learning Learner
           </motion.p>
+
 
           {/* Contact Info */}
           <motion.div 
