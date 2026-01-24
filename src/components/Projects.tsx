@@ -28,7 +28,7 @@ const Projects = () => {
     {
       title: "ImageAuthentify",
       description: "An innovative ML-based image authentication system that detects tampering and AI-generated images using advanced machine learning algorithms. Won 5th Prize at KIET Hackathon for its innovative approach.",
-      date: "Jul 2024",
+      date: "Jan 2025",
       technologies: ["Python", "Machine Learning", "Computer Vision", "TensorFlow", "OpenCV"],
       features: [
         "Advanced ML algorithms for image tampering detection",
@@ -40,7 +40,23 @@ const Projects = () => {
       demo: "#",
       type: "Machine Learning Project",
       award: "5th Prize - KIET Hackathon"
+    },
+    {
+      title: "Lets Note",
+      description: "A full-stack note-taking web application built using FastAPI and MongoDB Atlas, enabling users to efficiently create, manage, and organize notes through a clean and responsive interface.",
+      date: "Jul 2024",
+      technologies: ["FastAPI", "MongoDB Atlas", "HTML", "CSS", "JavaScript", "Jinja2"],
+      features: [
+        "Implemented complete CRUD functionality for note creation, retrieval, updating, and deletion",
+        "Server-side rendering using Jinja2 for improved performance and dynamic content handling",
+        "Responsive and user-friendly UI designed with HTML, CSS, and JavaScript",
+        "Seamless integration of FastAPI backend with MongoDB Atlas for reliable data storage"
+      ],
+      github: "https://github.com/rishithapemmireddy",
+      demo: "#",
+      type: "Full-Stack Web Application"
     }
+
   ];
 
   return (
