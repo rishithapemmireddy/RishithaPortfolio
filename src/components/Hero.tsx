@@ -138,15 +138,15 @@ const Hero = () => {
             </Button>
             <Button 
               size="lg"
-              variant="outline"
               onClick={() => {
                 const element = document.querySelector('#contact');
                 if (element) element.scrollIntoView({ behavior: 'smooth' });
               }}
-              className="border-white text-white hover:bg-white hover:text-primary"
+              className="bg-white text-primary hover:bg-white/90 shadow-glow"
             >
               Get In Touch
             </Button>
+          
           </motion.div>
         </motion.div>
 

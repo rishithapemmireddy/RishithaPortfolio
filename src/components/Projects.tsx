@@ -131,7 +131,7 @@ const Projects = () => {
                 </div>
 
                 {/* Links */}
-                <div className="flex gap-3">
+                {/* <div className="flex gap-3">
                   <Button
                     variant="outline"
                     size="sm"
@@ -149,7 +149,7 @@ const Projects = () => {
                     <ExternalLink className="h-4 w-4" />
                     Live Demo
                   </Button>
-                </div>
+                </div> */}
               </motion.div>
             ))}
           </div>

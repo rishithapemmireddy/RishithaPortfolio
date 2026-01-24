@@ -95,12 +95,7 @@ const Education = () => {
               </div>
 
               {/* GPA Badge */}
-              <div className="text-center">
-                <div className="w-24 h-24 bg-gradient-primary rounded-2xl flex flex-col items-center justify-center text-white shadow-glow">
-                  <div className="text-2xl font-bold">8.0</div>
-                  <div className="text-xs">GPA</div>
-                </div>
-              </div>
+              
             </div>
           </motion.div>
         </motion.div>

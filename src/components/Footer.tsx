@@ -100,7 +100,7 @@ const Footer = () => {
           <p className="text-muted-foreground flex items-center justify-center gap-2">
             © {currentYear} Rishitha Pemmireddy. Made with 
             <Heart className="h-4 w-4 text-red-500 fill-current" />
-            and React.js
+            
           </p>
         </div>
       </div>

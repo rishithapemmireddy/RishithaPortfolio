@@ -41,17 +41,15 @@ const Experience = () => {
       duration: "Mar 2025 – Present",
       location: "KIET, India",
       description: [
-        "Leading development initiatives and mentoring junior developers",
-        "Building innovative college-level projects with real-world applications",
-        "Enhancing technical workshops and guiding peers in modern technologies",
-        "Collaborating with club members on AI, ML, and full-stack development projects"
+        "Contributing as a Senior Developer to a team-based React Native Android project (Insta Aid – Women Safety App)",
+        "Supporting development initiatives, code reviews, and mentoring junior members within the team"
       ],
       type: "Leadership Role"
     },
     {
       company: "Parardhi Technologies",
       position: "AI/ML Intern",
-      duration: "Sep 2025 – Present",
+      duration: "Sep 2025 – jan 2026",
       location: "Remote",
       description: [
         "Working on Artificial Intelligence and Machine Learning model development",
