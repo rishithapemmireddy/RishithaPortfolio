@@ -36,7 +36,7 @@ const Header = () => {
   const handleDownloadResume = () => {
     // Create a placeholder PDF link - replace with actual resume URL
     const link = document.createElement('a');
-    link.href = '/resume.pdf'; // Replace with actual resume file
+    link.href = '../public/RishithaPemmireddy_Resume.pdf'; // Replace with actual resume file
     link.download = 'Rishitha_Pemmireddy_Resume.pdf';
     document.body.appendChild(link);
     link.click();
