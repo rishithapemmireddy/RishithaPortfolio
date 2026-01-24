@@ -52,24 +52,33 @@ const Hero = () => {
           className="max-w-4xl mx-auto"
         >
           <motion.h1 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2, duration: 0.8 }}
-            className="text-5xl md:text-7xl font-bold text-white mb-6 flex items-center justify-center gap-6"
-          >
-            Rishitha Pemmireddy
+  initial={{ opacity: 0, y: 20 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ delay: 0.2, duration: 0.8 }}
+  className="flex flex-col md:flex-row items-center justify-center gap-6 text-white mb-6"
+>
+  {/* Avatar first on mobile */}
+  <motion.div 
+    layoutId="profileAvatar"
+    transition={{ duration: 0.7, ease: "easeInOut" }}
+    className="w-32 h-32 sm:w-36 sm:h-36 md:w-40 md:h-40"
+  >
+    <Avatar className="w-full h-full rounded-full border-4 border-white">
+      <AvatarImage 
+        src="/pics/rishipivc.jpg" 
+        className="object-cover"
+      />
+      <AvatarFallback>RP</AvatarFallback>
+    </Avatar>
+  </motion.div>
 
-            {/* Big Circle Avatar */}
-            <motion.div 
-              layoutId="profileAvatar"
-              transition={{ duration: 0.7, ease: "easeInOut" }}
-              className="w-40 h-40"  // big
-            >
-              <Avatar className="w-full h-full border-4 border-white">
-                <AvatarImage src="/pics/rishipivc.jpg" />
-              </Avatar>
-            </motion.div>
-          </motion.h1>
+  {/* Name below image on mobile */}
+  <span className="text-4xl sm:text-5xl md:text-7xl font-bold text-center">
+    Rishitha <br className="block md:hidden" />
+    <span className="font-light">Pemmireddy</span>
+  </span>
+</motion.h1>
+
 
           {/* Tagline */}
           <motion.p 
